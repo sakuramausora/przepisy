@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:40:04.829Z",
+  "updatedAt": "2026-12-14T16:44:08.006Z",
   "recipes": [
     {
       "id": "042f3ab9-1e74-4143-aeb5-14d5c06585b5",
@@ -1314,6 +1314,61 @@
       "checked": false,
       "fromRecipes": [],
       "manual": true
+    },
+    {
+      "id": "d222589d-f0ea-4319-83cb-e5b9e2ac2e14",
+      "name": "kurczak",
+      "unit": "g",
+      "quantity": 1000,
+      "checked": false,
+      "fromRecipes": [
+        "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
+      ],
+      "manual": false
+    },
+    {
+      "id": "9525924a-a25a-4088-bf31-b5ab03c34867",
+      "name": "cebula",
+      "unit": "g",
+      "quantity": 200,
+      "checked": false,
+      "fromRecipes": [
+        "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
+      ],
+      "manual": false
+    },
+    {
+      "id": "92e75c11-2556-475a-8ed3-13ee4fb145e4",
+      "name": "przecier pomidorowy",
+      "unit": "g",
+      "quantity": 600,
+      "checked": false,
+      "fromRecipes": [
+        "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
+      ],
+      "manual": false
+    },
+    {
+      "id": "91896e1b-7bd6-41eb-9293-036ede27588a",
+      "name": "pasta imbirowo-czosnkowa",
+      "unit": "g",
+      "quantity": 22,
+      "checked": false,
+      "fromRecipes": [
+        "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
+      ],
+      "manual": false
+    },
+    {
+      "id": "e8b90715-d64c-466a-8a45-87d7cea2e34d",
+      "name": "śmietanka",
+      "unit": "ml",
+      "quantity": 90,
+      "checked": false,
+      "fromRecipes": [
+        "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
+      ],
+      "manual": false
     }
   ]
 }
