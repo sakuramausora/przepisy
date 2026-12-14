@@ -1,7 +1,267 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-05T14:10:25.070Z",
+  "updatedAt": "2026-12-14T16:01:06.217Z",
   "recipes": [
+    {
+      "id": "042f3ab9-1e74-4143-aeb5-14d5c06585b5",
+      "title": "Kadai Chicken",
+      "description": "Popularne danie kuchni indyjskiej, w którym kurczak jest wolno gotowany z pomidorami i aromatyczną mieszanką przypraw kadai masala.",
+      "servings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 35,
+      "totalMinutes": 50,
+      "tags": [
+        "kurczak",
+        "kuchnia indyjska",
+        "obiad",
+        "pikantne"
+      ],
+      "ingredients": [
+        {
+          "id": "d61684d3-d2eb-4e30-9c54-768c16ca7232",
+          "raw": "500 g boneless chicken",
+          "name": "kurczak",
+          "quantity": 500,
+          "unit": "g",
+          "note": "bez kości, pokrojony w kawałki"
+        },
+        {
+          "id": "72bddb1c-a3b5-47fb-a5ec-1f6a81307a91",
+          "raw": "100 g onions chopped finely",
+          "name": "cebula",
+          "quantity": 100,
+          "unit": "g",
+          "note": "drobno posiekana"
+        },
+        {
+          "id": "d0d5c76e-fcc8-4d26-b6af-abe8201a8ab3",
+          "raw": "300 g tomato puree",
+          "name": "przecier pomidorowy",
+          "quantity": 300,
+          "unit": "g",
+          "note": "zblendowane świeże pomidory"
+        },
+        {
+          "id": "75431e39-3dfc-478d-bb41-f069ddc21c01",
+          "raw": "11 g ginger garlic paste",
+          "name": "pasta imbirowo-czosnkowa",
+          "quantity": 11,
+          "unit": "g",
+          "note": "ok. 0.75 łyżki"
+        },
+        {
+          "id": "10601c82-88a6-48f3-9ffd-3e0ac57bbcce",
+          "raw": "37.5 ml oil or ghee",
+          "name": "olej",
+          "quantity": 37.5,
+          "unit": "ml",
+          "note": "lub masło klarowane"
+        },
+        {
+          "id": "726b19c6-1fc4-48df-b77b-43472689c7ec",
+          "raw": "1 Kashmiri dried red chili",
+          "name": "suszona papryka chili",
+          "quantity": 1,
+          "unit": "szt",
+          "note": "kaszmirska, przełamana"
+        },
+        {
+          "id": "0286a7a1-e725-455d-8e88-af87c0c9bdc4",
+          "raw": "2.5 g cumin seeds",
+          "name": "kmin rzymski",
+          "quantity": 2.5,
+          "unit": "g",
+          "note": "opcjonalnie"
+        },
+        {
+          "id": "eed67fd6-f42e-4d91-bf20-012bcf258881",
+          "raw": "3 g salt",
+          "name": "sól",
+          "quantity": 3,
+          "unit": "g",
+          "note": "do smaku"
+        },
+        {
+          "id": "6c4e82c2-ffb3-45dc-ba87-5ee5b848385a",
+          "raw": "2.5 g Kashmiri red chili powder",
+          "name": "papryka chili w proszku",
+          "quantity": 2.5,
+          "unit": "g",
+          "note": "kaszmirska"
+        },
+        {
+          "id": "8f3d7df2-aeaf-4d8c-9007-6bd5bf38f82f",
+          "raw": "1 g turmeric",
+          "name": "kurkuma",
+          "quantity": 1,
+          "unit": "g",
+          "note": "w proszku"
+        },
+        {
+          "id": "61156463-d919-4be7-ba23-ebf3c223adcd",
+          "raw": "4 g garam masala",
+          "name": "garam masala",
+          "quantity": 4,
+          "unit": "g",
+          "note": "do smaku"
+        },
+        {
+          "id": "e76af6e7-52c1-4373-88d4-a612360ef30a",
+          "raw": "1 tsp kasuri methi",
+          "name": "kozieradka",
+          "quantity": 5,
+          "unit": "ml",
+          "note": "suszone liście"
+        },
+        {
+          "id": "fd080a98-fe24-4f0e-8bb0-fadaa50df621",
+          "raw": "45 ml heavy cream or yogurt",
+          "name": "śmietanka",
+          "quantity": 45,
+          "unit": "ml",
+          "note": "lub jogurt"
+        },
+        {
+          "id": "cb4b8252-9e87-4763-9d00-1b708021ecd6",
+          "raw": "2 tbsp coriander leaves",
+          "name": "kolendra",
+          "quantity": 30,
+          "unit": "ml",
+          "note": "świeża, posiekana"
+        },
+        {
+          "id": "82412aa3-9114-4eee-bd33-2fcbf87da4ef",
+          "raw": "15 g butter",
+          "name": "masło",
+          "quantity": 15,
+          "unit": "g",
+          "note": "do smażenia warzyw"
+        },
+        {
+          "id": "5c02330f-e8d5-4d0e-bb1b-0afe4c7176a1",
+          "raw": "125 ml onions cubed",
+          "name": "cebula",
+          "quantity": 125,
+          "unit": "ml",
+          "note": "pokrojona w kostkę"
+        },
+        {
+          "id": "61cd1573-1542-42a6-ba0b-b2b64b323a00",
+          "raw": "125 ml capsicums cubed",
+          "name": "papryka",
+          "quantity": 125,
+          "unit": "ml",
+          "note": "pokrojona w kostkę"
+        },
+        {
+          "id": "fe50ac6b-3f76-4998-822d-b36e39709488",
+          "raw": "22.5 ml coriander seeds",
+          "name": "kolendra",
+          "quantity": 22.5,
+          "unit": "ml",
+          "note": "nasiona do kadai masala"
+        },
+        {
+          "id": "3db66c52-f54b-444c-9129-6b46fb448006",
+          "raw": "5 ml fennel seeds",
+          "name": "koper włoski",
+          "quantity": 5,
+          "unit": "ml",
+          "note": "nasiona do kadai masala"
+        },
+        {
+          "id": "71e89232-c7b5-48b4-8b2a-4e3befcaaf5a",
+          "raw": "2 cloves",
+          "name": "goździki",
+          "quantity": 2,
+          "unit": "szt",
+          "note": "do kadai masala"
+        },
+        {
+          "id": "d7789318-2777-4b82-a81f-e6e8a3c8670d",
+          "raw": "1.25 cm cinnamon",
+          "name": "cynamon",
+          "quantity": 1.25,
+          "unit": "cm",
+          "note": "laska do kadai masala"
+        },
+        {
+          "id": "16eb177f-335b-4548-87e4-c9d5e978a054",
+          "raw": "3 green cardamoms",
+          "name": "kardamon",
+          "quantity": 3,
+          "unit": "szt",
+          "note": "zielony, do kadai masala"
+        },
+        {
+          "id": "8453822d-7531-4119-b6db-3a830ca09979",
+          "raw": "0.5 g black pepper corn",
+          "name": "pieprz czarny",
+          "quantity": 0.5,
+          "unit": "g",
+          "note": "ziarna do kadai masala"
+        }
+      ],
+      "steps": [
+        {
+          "id": "c695d71e-1bf5-4d4c-aec6-7a90639010c1",
+          "text": "Przygotuj kadai masala: na suchej patelni upraż nasiona kolendry i suszone chili przez 2 minuty. Dodaj goździki, kardamon, koper włoski i cynamon, smaż jeszcze 1-2 minuty do uzyskania aromatu. Ostudź i zmiel na drobny proszek.",
+          "durationMinutes": 4
+        },
+        {
+          "id": "5e5ee144-77e9-4571-bc1c-1732014f0d9a",
+          "text": "Na patelni rozgrzej olej lub ghee, dodaj kmin rzymski i suszone chili. Gdy zaczną skwierczeć, dodaj posiekaną cebulę i smaż na złoty kolor.",
+          "durationMinutes": 5
+        },
+        {
+          "id": "346b7691-be7d-4503-a352-0984b85b6748",
+          "text": "Dodaj pastę imbirowo-czosnkową i smaż przez około minutę.",
+          "durationMinutes": 1
+        },
+        {
+          "id": "2affa1b6-4ec5-4bf5-a590-c5eaf76bcd62",
+          "text": "Dodaj kurczaka i smaż, aż zmieni kolor na jasny.",
+          "durationMinutes": 4
+        },
+        {
+          "id": "432c5325-9612-490f-9e7b-56ab2410402a",
+          "text": "Zmniejsz ogień, dodaj kurkumę, chili w proszku, sól oraz przygotowaną mieszankę kadai masala. Wymieszaj.",
+          "durationMinutes": 1
+        },
+        {
+          "id": "87929313-8114-464e-9567-385d205b53fb",
+          "text": "Wlej przecier pomidorowy i gotuj na średnim ogniu, aż sos zgęstnieje i straci surowy smak.",
+          "durationMinutes": 4
+        },
+        {
+          "id": "cff4f973-2e77-42f9-9d5b-2934d487f385",
+          "text": "Przykryj patelnię częściowo i gotuj, aż kurczak będzie miękki i w pełni ugotowany.",
+          "durationMinutes": 10
+        },
+        {
+          "id": "76e02c24-56a8-431f-9bf2-6955b6149edc",
+          "text": "Opcjonalnie: na osobnej patelni rozpuść masło, dodaj pokrojoną cebulę i paprykę, smaż na dużym ogniu przez 2-3 minuty, aby pozostały chrupiące. Dodaj do kurczaka.",
+          "durationMinutes": 3
+        },
+        {
+          "id": "1f00a28c-126a-4aa2-bc9a-16749ffaac6b",
+          "text": "Dodaj garam masalę, kozieradkę i śmietankę (lub jogurt/puree z nerkowców). Gotuj jeszcze przez chwilę.",
+          "durationMinutes": 3
+        },
+        {
+          "id": "70194e06-c3f1-4125-bde7-887c8fd3a439",
+          "text": "Podawaj udekorowane świeżą kolendrą.",
+          "durationMinutes": 0
+        }
+      ],
+      "warnings": [
+        "Przepis został w pełni odczytany ze strony internetowej. Ilości zostały przeliczone na system metryczny zgodnie z instrukcją."
+      ],
+      "source": "https://www.indianhealthyrecipes.com/kadai-chicken/",
+      "sourceType": "url",
+      "createdAt": "2026-12-14T16:01:02.206Z",
+      "updatedAt": "2026-12-14T16:01:02.206Z"
+    },
     {
       "id": "c2635745-06f1-4513-9a80-6fc16fbd6451",
       "title": "Methi Matar Malai",
