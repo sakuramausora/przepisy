@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:44:08.006Z",
+  "updatedAt": "2026-12-14T17:02:35.299Z",
   "recipes": [
     {
       "id": "042f3ab9-1e74-4143-aeb5-14d5c06585b5",
@@ -1256,17 +1256,6 @@
       "manual": false
     },
     {
-      "id": "d7d0e00c-a996-426e-b994-bbc4d9583685",
-      "name": "masło",
-      "unit": "g",
-      "quantity": 15,
-      "checked": false,
-      "fromRecipes": [
-        "c2635745-06f1-4513-9a80-6fc16fbd6451"
-      ],
-      "manual": false
-    },
-    {
       "id": "b258bf1a-abcd-4e5a-af96-ec38ea1f619e",
       "name": "zielony groszek",
       "unit": "g",
@@ -1307,15 +1296,6 @@
       "manual": true
     },
     {
-      "id": "a111720e-f6f0-4892-9705-4901e9034778",
-      "name": "Mleko",
-      "unit": "",
-      "quantity": 0,
-      "checked": false,
-      "fromRecipes": [],
-      "manual": true
-    },
-    {
       "id": "d222589d-f0ea-4319-83cb-e5b9e2ac2e14",
       "name": "kurczak",
       "unit": "g",
@@ -1331,7 +1311,7 @@
       "name": "cebula",
       "unit": "g",
       "quantity": 200,
-      "checked": false,
+      "checked": true,
       "fromRecipes": [
         "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
       ],
@@ -1342,7 +1322,7 @@
       "name": "przecier pomidorowy",
       "unit": "g",
       "quantity": 600,
-      "checked": false,
+      "checked": true,
       "fromRecipes": [
         "042f3ab9-1e74-4143-aeb5-14d5c06585b5"
       ],
